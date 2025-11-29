@@ -1,0 +1,7 @@
+<h1>Your Cart</h1>
+
+{% for product in cart.products.all %}
+    <p>{{ product.name }} - ${{ product.price }}</p>
+{% empty %}
+    <p>Your cart is empty.</p>
+{% endfor %}
